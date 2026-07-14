@@ -4,7 +4,7 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/fior512/Sepia?logo=github)
 ![Unique Cloners](https://img.shields.io/badge/Unique_Cloners-156-blue?logo=github)
 
-A native C++20 plotting framework for publication-quality 2D visualizations. Single-Header and Zero external dependencies.
+A native C++17 plotting framework for publication-quality 2D visualizations. Single-Header and Zero external dependencies.
 
 Handles datasets from a few points to **tens of millions** through built-in LTTB (Largest-Triangle-Three-Buckets) decimation.
 
